@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large / derived data: never committed
+data/*.pdf
+data/vector_store/
+logs/

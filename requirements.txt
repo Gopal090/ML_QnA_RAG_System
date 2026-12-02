@@ -1,0 +1,13 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+groq
+python-dotenv
+pyyaml
+numpy
+fastapi
+uvicorn
+streamlit
+pytest
+httpx

@@ -1,0 +1,37 @@
+{
+  "description": "A retrieved passage counts as a hit when it contains ALL terms in must_contain (case-insensitive). run_eval.py first checks that every question is answerable, i.e. at least one indexed chunk contains all its terms.",
+  "in_domain": [
+    {"q": "What is dropout and why does it help prevent overfitting?", "must_contain": ["dropout", "overfitting"]},
+    {"q": "How does weight decay regularize a model?", "must_contain": ["weight decay", "l2"]},
+    {"q": "What does batch normalization do to the activations of a layer?", "must_contain": ["batch normalization", "mean", "variance"]},
+    {"q": "What is a residual block in a ResNet?", "must_contain": ["residual block", "identity"]},
+    {"q": "How does the forget gate of an LSTM work?", "must_contain": ["forget gate", "memory cell"]},
+    {"q": "What is the vanishing gradient problem?", "must_contain": ["vanishing gradient"]},
+    {"q": "How does the Adam optimizer work?", "must_contain": ["adam", "momentum"]},
+    {"q": "What is the softmax function used for?", "must_contain": ["softmax", "probabilit"]},
+    {"q": "What are padding and stride in convolutional layers?", "must_contain": ["padding", "stride"]},
+    {"q": "What does max pooling do?", "must_contain": ["pooling window", "maximum"]},
+    {"q": "What is self-attention in a Transformer?", "must_contain": ["self-attention", "transformer"]},
+    {"q": "What is multi-head attention?", "must_contain": ["multi-head attention"]},
+    {"q": "How does positional encoding work in the Transformer?", "must_contain": ["positional encoding", "cosine"]},
+    {"q": "What is the difference between overfitting and underfitting?", "must_contain": ["underfitting", "overfitting"]},
+    {"q": "What is K-fold cross-validation?", "must_contain": ["k-fold", "cross-validation"]},
+    {"q": "What is minibatch stochastic gradient descent?", "must_contain": ["minibatch", "stochastic gradient descent"]},
+    {"q": "How does the skip-gram model in word2vec work?", "must_contain": ["skip-gram", "context words"]},
+    {"q": "What are the generator and discriminator in a GAN?", "must_contain": ["generator", "discriminator"]},
+    {"q": "How does backpropagation use the chain rule?", "must_contain": ["backpropagation", "chain rule"]},
+    {"q": "What is the encoder-decoder architecture for sequence transduction?", "must_contain": ["encoder", "decoder", "sequence"]},
+    {"q": "How does beam search decode a sequence?", "must_contain": ["beam search"]},
+    {"q": "What is fine-tuning in transfer learning for computer vision?", "must_contain": ["fine-tuning", "pretrained"]},
+    {"q": "What is a bidirectional recurrent neural network?", "must_contain": ["bidirectional", "backward"]},
+    {"q": "What is the role of the learning rate in gradient descent?", "must_contain": ["learning rate", "gradient descent"]}
+  ],
+  "off_topic": [
+    "Who won the FIFA World Cup in 2018?",
+    "What is the capital of France?",
+    "How do I bake a chocolate cake?",
+    "What is the best smartphone to buy this year?",
+    "Who is the prime minister of India?",
+    "Give me a recipe for butter chicken."
+  ]
+}

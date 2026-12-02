@@ -1,0 +1,24 @@
+{
+  "n_questions": 24,
+  "retrieval": {
+    "dense": {
+      "hit@1": 0.458,
+      "hit@3": 0.583,
+      "hit@5": 0.75,
+      "hit@10": 0.792,
+      "MRR@10": 0.558
+    },
+    "dense + rerank": {
+      "hit@1": 0.583,
+      "hit@3": 0.75,
+      "hit@5": 0.792,
+      "hit@10": 0.792,
+      "MRR@10": 0.647
+    }
+  },
+  "gate": {
+    "min_rerank_score": -6.0,
+    "off_topic_rejected": "6/6",
+    "in_domain_kept": "24/24"
+  }
+}
