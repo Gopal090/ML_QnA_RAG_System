@@ -137,4 +137,4 @@ Python, PyMuPDF, sentence-transformers (embeddings and cross-encoder), ChromaDB,
 
 ## Author
 
-**Gopal Kaushik**: [GitHub](https://github.com/Gopal090) | [LinkedIn](https://www.linkedin.com/in/gopal-kaushik-36b89a26b/)
+**Gopal Kaushik**: [GitHub](https://github.com/Gopal090) | [LinkedIn](https://www.linkedin.com/in/gopal-kaushik-36b89a26b/) | [Portfolio](https://gopal090.github.io)
